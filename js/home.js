@@ -19,7 +19,8 @@
     ['@WOOYA', 'FELIX'],
     ['THE GENESIS', 'DREI'],
     ['FULCRUM', 'KYLE / LUCA'],
-    ['SERAPHIX', 'AISELION / SEGA']
+    ['SERAPHIX', 'AISELION / SEGA'],
+    ['AFTERMESS', '10 / 4']
   ];
   var OWN_BANNERS = [
     ['img/banner.jpg', 'END OF EDEN 배너 1'],
