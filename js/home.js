@@ -20,7 +20,7 @@
     ['THE GENESIS', 'DREI'],
     ['FULCRUM', 'KYLE / LUCA'],
     ['SERAPHIX', 'AISELION / SEGA'],
-    ['AFTERMESS', '10 / 4'],
+    ['AFTERMESS', '4 / 10'],
     ['EOC', 'DANIEL']
   ];
   var OWN_BANNERS = [
