@@ -13,6 +13,7 @@
 
   var CARE_NOTE = '소중한 인연이 있어 더이상 모시지 않습니다';
   var CARE_LIST = [
+    ['THEMIS', 'DAVID HART / VEIN / N'],
     ['이리와 내 사랑', 'DIETRICH'],
     ['@WOOYA', 'FELIX'],
     ['THE GENESIS', 'DREI'],
