@@ -4,7 +4,6 @@
     ['OPEN · 비이입, CBC\n'],
     ['MAIN', 'tag'], ['ARCH', 'b'], [' ', 'gap'], ['EDEN\n'],
     ['SUB', 'tag'], ['THE GENESIS', 'b'], [' ', 'gap'], ['SECHS\n'],
-    ['', 'tag'], ['THEMIS', 'b'], [' ', 'gap'], ['LUMEN / ATROPOS\n'],
     ['탐복 X 비팔알림 / 리트윗 OFF\n1T 1D 지향\n배려 리스트는 상호기재로 진행합니다']
   ];
   var NOTICE = NOTICE_PARTS.map(function (part) { return part[0]; }).join('');
@@ -14,7 +13,6 @@
 
   var CARE_NOTE = '소중한 인연이 있어 더이상 모시지 않습니다';
   var CARE_LIST = [
-    ['THEMIS', 'DAVID HART / VEIN / N'],
     ['이리와 내 사랑', 'DIETRICH'],
     ['@WOOYA', 'FELIX'],
     ['THE GENESIS', 'DREI'],
