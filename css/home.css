@@ -91,6 +91,7 @@ button { font: inherit; color: inherit; }
 @supports not selector(::-webkit-scrollbar) { .win__scroll { scrollbar-width: thin; scrollbar-color: #b9bcc0 transparent; } }
 .win__scroll--banner { max-height: none; overflow: visible; padding-right: 12px; align-items: flex-start; gap: 8px; font-family: inherit; }
 .win__scroll--banner img { display: block; width: 200px; height: 40px; object-fit: cover; }
+.win__scroll--banner img.is-tall { height: auto; }
 .win__scroll--banner a { position: relative; display: block; width: 200px; height: 40px; overflow: hidden; }
 /* 맞팔 배너: 올리면 흐려지고 이름이 뜬다 */
 .win__scroll--banner a img { transition: filter .22s ease; }
