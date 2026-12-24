@@ -27,7 +27,8 @@
     ['img/banner2.jpg', 'END OF EDEN 배너 2']
   ];
   var MUTUALS = [
-    ['https://b2stsummer.vercel.app/', 'img/banners/fellow-agent-002.png', 'RASPBERRY PLACE']
+    ['https://b2stsummer.vercel.app/', 'img/banners/fellow-agent-002.png', 'RASPBERRY PLACE'],
+    ['https://sachamercier.carrd.co/', 'img/banners/mutual-drei-auto.jpg', 'DREI × AUTO']
   ];
   var TRACKS = [
     { videoId: 'gj_94e-fxlY', title: 'ザムザ (INST)', artist: 'てにをは', duration: 212 },
@@ -107,7 +108,8 @@
     box.append(el('span', { class: 'banner-head' }, ['MUTUALS']));
     MUTUALS.forEach(function (agent) {
       box.append(el('a', { href: agent[0], target: '_blank', rel: 'noopener noreferrer', 'aria-label': agent[2] + ' 새 창에서 열기' }, [
-        el('img', { src: agent[1], alt: agent[2], width: '200', height: '40' })
+        el('img', { src: agent[1], alt: '', width: '200', height: '40' }),
+        el('span', { 'aria-hidden': 'true' }, [agent[2]])
       ]));
     });
   });
