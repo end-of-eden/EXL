@@ -30,7 +30,7 @@
     ['https://sachamercier.carrd.co/', 'img/banners/mutual-drei-auto.jpg', 'Ta moitié !']
   ];
   var TRACKS = [
-    { videoId: 'qVFwbX4xg7U', title: 'Dance of the Sugar Plum Fairy', artist: 'Tchaikovsky', duration: 0 }
+    { videoId: 'qVFwbX4xg7U', title: 'Dance of the Sugar Plum Fairy', artist: 'Tchaikovsky', duration: 123 }
   ];
 
   var root = document.documentElement;
