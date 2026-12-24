@@ -20,10 +20,11 @@
     ['THE GENESIS', 'DREI'],
     ['FULCRUM', 'KYLE / LUCA'],
     ['AFTERMESS', '4 / 10'],
-    ['EOC', 'DANIEL']
+    ['EOC', 'DANIEL'],
+    ['ARCH', 'HUGO']
   ];
   var OWN_BANNERS = [
-    ['img/banners/free-1.jpg', 'FREE 배너 1'],
+    ['img/banners/free-1.jpg', 'FREE 배너 1', 71],
     ['img/banners/free-2.jpg', 'FREE 배너 2']
   ];
   var MUTUALS = [
@@ -92,7 +93,7 @@
   });
   document.querySelectorAll('[data-banner-list]').forEach(function (box) {
     OWN_BANNERS.forEach(function (banner) {
-      box.append(el('img', { src: banner[0], alt: banner[1], width: '200', height: '40' }));
+      box.append(el('img', { src: banner[0], alt: banner[1], width: '200', height: String(banner[2] || 40), class: banner[2] ? 'is-tall' : '' }));
     });
     box.append(el('span', { class: 'banner-head' }, ['MUTUALS']));
     MUTUALS.forEach(function (agent) {
