@@ -30,18 +30,7 @@
     ['https://sachamercier.carrd.co/', 'img/banners/mutual-drei-auto.jpg', 'Ta moitié !']
   ];
   var TRACKS = [
-    { videoId: 'gj_94e-fxlY', title: 'ザムザ (INST)', artist: 'てにをは', duration: 212 },
-    { videoId: 'O43m7A9Qi7Y', title: 'ツギハギスタッカート (INST)', artist: 'REN', duration: 252 },
-    { videoId: 'rBa4ZYxI4vM', title: '미안해 널 미워해', artist: '자우림', duration: 236 },
-    { videoId: 'CgiPuXwhhfY', title: 'SOS', artist: 'Avicii', duration: 158 },
-    { videoId: 'QW87DP4-elQ', title: 'cares', artist: 'The Poles', duration: 275 },
-    { videoId: 'ACDf9fhpuqo', title: 'Whiskey and Morphine', artist: 'Alexander Jean', duration: 306 },
-    { videoId: 'FtJUS7jW1sY', title: '너를 위해', artist: '임재범', duration: 247 },
-    { videoId: '1WXjtu5T6Ms', title: '隣に…', artist: 'Release', duration: 310 },
-    { videoId: 'h1QTkwJnX0E', title: 'はぐ', artist: 'MORE MORE JUMP！ × 鏡音レン', duration: 160 },
-    { videoId: 'KnTzSpNJ-M8', title: 'after the play is over', artist: 'dosii', duration: 236 },
-    { videoId: 'MjQjaB-HedA', title: 'Track 9', artist: '이소라', duration: 232 },
-    { videoId: 'MK_Su-gQ7SQ', title: '죽여줘', artist: '보수동쿨러', duration: 243 }
+    { videoId: 'qVFwbX4xg7U', title: 'Dance of the Sugar Plum Fairy', artist: 'Tchaikovsky', duration: 0 }
   ];
 
   var root = document.documentElement;
@@ -362,6 +351,7 @@
         onReady: function () {
           ready = true;
           yt.setVolume(35);
+          if (yt.getDuration() > 0) paintTime(0, yt.getDuration());
           if (wantPlay) yt.playVideo();
         },
         onStateChange: function (event) {
@@ -369,8 +359,10 @@
           playing = event.data === YT.PlayerState.PLAYING || event.data === YT.PlayerState.BUFFERING;
           if (playing) stopListening();
           paintPlaying();
+          if (yt.getDuration() > 0) paintTime(yt.getCurrentTime(), yt.getDuration());
         },
-        onError: function () { load(index + 1, true); }
+        // 곡이 하나뿐이면 같은 곡을 계속 다시 부르지 않게 멈춘다
+        onError: function () { if (TRACKS.length > 1) load(index + 1, true); }
       }
     });
   };
