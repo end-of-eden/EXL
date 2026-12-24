@@ -28,7 +28,8 @@
     ['img/banners/free-2.jpg', 'FREE 배너 2']
   ];
   var MUTUALS = [
-    ['https://sachamercier.carrd.co/', 'img/banners/mutual-drei-auto.jpg', 'Ta moitié !']
+    ['https://sachamercier.carrd.co/', 'img/banners/mutual-drei-auto.jpg', 'Ta moitié !'],
+    ['https://aboutmung.carrd.co/', 'img/banners/mutual-aboutmung.jpg', 'aboutmung', 84]
   ];
   var TRACKS = [
     { videoId: 'qVFwbX4xg7U', title: 'Dance of the Sugar Plum Fairy', artist: 'Tchaikovsky', duration: 123 }
@@ -97,9 +98,8 @@
     });
     box.append(el('span', { class: 'banner-head' }, ['MUTUALS']));
     MUTUALS.forEach(function (agent) {
-      box.append(el('a', { href: agent[0], target: '_blank', rel: 'noopener noreferrer', 'aria-label': agent[2] + ' 새 창에서 열기' }, [
-        el('img', { src: agent[1], alt: '', width: '200', height: '40' }),
-        el('span', { 'aria-hidden': 'true' }, [agent[2]])
+      box.append(el('a', { href: agent[0], target: '_blank', rel: 'noopener noreferrer', 'aria-label': agent[2] + ' 새 창에서 열기', class: agent[3] ? 'is-tall' : '' }, [
+        el('img', { src: agent[1], alt: '', width: '200', height: String(agent[3] || 40), class: agent[3] ? 'is-tall' : '' })
       ]));
     });
   });
