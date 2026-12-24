@@ -29,7 +29,7 @@
   ];
   var MUTUALS = [
     ['https://sachamercier.carrd.co/', 'img/banners/mutual-drei-auto.jpg', 'Ta moitié !'],
-    ['https://aboutmung.carrd.co/', 'img/banners/mutual-aboutmung.jpg', 'aboutmung', 84]
+    ['https://aboutmung.carrd.co/', 'img/banners/mutual-aboutmung.jpg', 'aboutmung']
   ];
   var TRACKS = [
     { videoId: 'qVFwbX4xg7U', title: 'Dance of the Sugar Plum Fairy', artist: 'Tchaikovsky', duration: 123 }
