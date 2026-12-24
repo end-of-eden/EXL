@@ -27,7 +27,7 @@
     ['img/banner2.jpg', 'END OF EDEN 배너 2']
   ];
   var MUTUALS = [
-    ['https://sachamercier.carrd.co/', 'img/banners/mutual-drei-auto.jpg', 'DREI × AUTO']
+    ['https://sachamercier.carrd.co/', 'img/banners/mutual-drei-auto.jpg', 'Ta moitié !']
   ];
   var TRACKS = [
     { videoId: 'gj_94e-fxlY', title: 'ザムザ (INST)', artist: 'てにをは', duration: 212 },
