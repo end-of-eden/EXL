@@ -23,8 +23,8 @@
     ['EOC', 'DANIEL']
   ];
   var OWN_BANNERS = [
-    ['img/banner.jpg', 'END OF EDEN 배너 1'],
-    ['img/banner2.jpg', 'END OF EDEN 배너 2']
+    ['img/banners/free-1.jpg', 'FREE 배너 1'],
+    ['img/banners/free-2.jpg', 'FREE 배너 2']
   ];
   var MUTUALS = [
     ['https://sachamercier.carrd.co/', 'img/banners/mutual-drei-auto.jpg', 'Ta moitié !']
