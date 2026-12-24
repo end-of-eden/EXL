@@ -27,9 +27,7 @@
     ['img/banner2.jpg', 'END OF EDEN 배너 2']
   ];
   var FELLOW_AGENTS = [
-    ['https://b2stsummer.vercel.app/', 'img/banners/fellow-agent-002.png', 'RASPBERRY PLACE'],
-    ['https://luvlog.me/nova', 'img/banners/fellow-agent-nova.jpg', 'NOVA'],
-    ['https://luvinfo.me/aiden', 'img/banners/fellow-agent-aiden-2.jpg', 'AIDEN']
+    ['https://b2stsummer.vercel.app/', 'img/banners/fellow-agent-002.png', 'RASPBERRY PLACE']
   ];
   var TRACKS = [
     { videoId: 'gj_94e-fxlY', title: 'ザムザ (INST)', artist: 'てにをは', duration: 212 },
