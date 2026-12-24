@@ -26,7 +26,7 @@
     ['img/banner.jpg', 'END OF EDEN 배너 1'],
     ['img/banner2.jpg', 'END OF EDEN 배너 2']
   ];
-  var FELLOW_AGENTS = [
+  var MUTUALS = [
     ['https://b2stsummer.vercel.app/', 'img/banners/fellow-agent-002.png', 'RASPBERRY PLACE']
   ];
   var TRACKS = [
@@ -104,8 +104,8 @@
     OWN_BANNERS.forEach(function (banner) {
       box.append(el('img', { src: banner[0], alt: banner[1], width: '200', height: '40' }));
     });
-    box.append(el('span', { class: 'banner-head' }, ['FELLOW AGENTS']));
-    FELLOW_AGENTS.forEach(function (agent) {
+    box.append(el('span', { class: 'banner-head' }, ['MUTUALS']));
+    MUTUALS.forEach(function (agent) {
       box.append(el('a', { href: agent[0], target: '_blank', rel: 'noopener noreferrer', 'aria-label': agent[2] + ' 새 창에서 열기' }, [
         el('img', { src: agent[1], alt: agent[2], width: '200', height: '40' })
       ]));
