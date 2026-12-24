@@ -32,8 +32,7 @@ button { font: inherit; color: inherit; }
 .hud-label small { font-size: 9px; letter-spacing: .12em; color: var(--sub); }
 .hud-label.is-locked { cursor: default; }
 /* LOG 아래 인용 */
-.hud-quote { margin-top: 14px; white-space: pre-line; line-height: 1.7; font-style: italic; }
-.stage--mobile .hud-quote { margin-top: 6px; }
+.hud-quote { margin-top: 6px; white-space: pre-line; line-height: 1.7; font-style: italic; }
 .hud-label > b, .hud-label > small { transition: transform .15s ease; }
 .hud-num { transition: color .15s ease; }
 /* Poppins 숫자는 폭이 제각각이라 칸을 고정해 [01] [00] 대괄호 간격을 맞춘다 */
