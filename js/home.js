@@ -21,7 +21,8 @@
     ['FULCRUM', 'KYLE / LUCA'],
     ['AFTERMESS', '4 / 10'],
     ['EOC', 'DANIEL'],
-    ['ARCH', 'HUGO']
+    ['ARCH', 'HUGO'],
+    ['@KIT', '서미르']
   ];
   var OWN_BANNERS = [
     ['img/banners/free-1.jpg', 'FREE 배너 1', 71],
@@ -29,7 +30,7 @@
   ];
   var MUTUALS = [
     ['https://sachamercier.carrd.co/', 'img/banners/mutual-drei-auto.jpg', 'Ta moitié !'],
-    ['https://aboutmung.carrd.co/', 'img/banners/mutual-aboutmung.jpg', 'aboutmung']
+    ['https://aboutmung.carrd.co/', 'img/banners/mutual-aboutmung-2.jpg', 'aboutmung']
   ];
   var TRACKS = [
     { videoId: 'qVFwbX4xg7U', title: 'Dance of the Sugar Plum Fairy', artist: 'Tchaikovsky', duration: 123 }
