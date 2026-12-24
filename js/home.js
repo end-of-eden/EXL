@@ -27,7 +27,6 @@
     ['img/banner2.jpg', 'END OF EDEN 배너 2']
   ];
   var MUTUALS = [
-    ['https://b2stsummer.vercel.app/', 'img/banners/fellow-agent-002.png', 'RASPBERRY PLACE'],
     ['https://sachamercier.carrd.co/', 'img/banners/mutual-drei-auto.jpg', 'DREI × AUTO']
   ];
   var TRACKS = [
