@@ -95,8 +95,6 @@ button { font: inherit; color: inherit; }
 .win__scroll--banner a { display: block; width: 200px; height: 40px; }
 .win__scroll--banner a.is-tall { height: auto; }
 .win__scroll--banner a:focus-visible { outline: 1px solid var(--ink); outline-offset: 2px; }
-/* 모바일은 화면 아래가 모자라서 배너 창만 스크롤 */
-.stage--mobile .win__scroll--banner { max-height: 232px; overflow-y: auto; padding-right: 3px; }
 .banner-head { margin-top: 6px; font-size: 10px; letter-spacing: .16em; font-weight: 700; }
 
 /* LIST·BANNER 창이 뜰 때 치직 */
