@@ -72,7 +72,7 @@
   // PC 라벨 작은 글씨를 번호 뒤 단어 시작선에 맞춘다
   function indentLabels() {
     document.querySelectorAll('.stage--pc .hud-label').forEach(function (label) {
-      var num = label.querySelector('.hud-num'), small = label.querySelector('small');
+      var num = label.querySelector('.hud-num'), small = label.querySelector(':scope > small');
       var word = num && num.nextSibling;
       if (!small || !word || word.nodeType !== 3) return;
       var range = document.createRange();
@@ -81,8 +81,8 @@
       var box = label.getBoundingClientRect();
       var scale = box.width / label.offsetWidth || 1;
       var indent = ((range.getBoundingClientRect().left - box.left) / scale) + 'px';
-      small.style.paddingLeft = indent;
-      var bars = label.querySelector('svg');
+      label.querySelectorAll(':scope > small').forEach(function (line) { line.style.paddingLeft = indent; });
+      var bars = label.querySelector(':scope > svg');
       if (bars) bars.style.left = indent;
     });
   }
@@ -90,7 +90,8 @@
   indentLabels();
 
   // D-day
-  var dday = 'D+' + (Math.floor((Date.now() - Date.UTC(2026, 0, 1)) / 86400000) + 1);
+  // 한국 시간 2026년 12월 24일이 D+1
+  var dday = 'D+' + (Math.floor((Date.now() + 9 * 3600000 - Date.UTC(2026, 11, 24)) / 86400000) + 1);
   document.querySelectorAll('[data-dday]').forEach(function (node) { node.textContent = dday; });
 
   // 리스트·배너 내용
