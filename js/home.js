@@ -1,9 +1,9 @@
 (function () {
-  // [글자, 모양] — tag: MAIN/SUB 칸, b: 장르, gap: 장르와 캐릭 사이
+  // [글자, 모양] — tag: ONLY/OPEN 칸, b: 장르, gap: 장르와 캐릭 사이
   var NOTICE_PARTS = [
-    ['OPEN · 비이입, CBC\n'],
-    ['MAIN', 'tag'], ['ARCH', 'b'], [' ', 'gap'], ['EDEN\n'],
-    ['SUB', 'tag'], ['THE GENESIS', 'b'], [' ', 'gap'], ['EVE\n'],
+    ['비이입, CBC\n'],
+    ['ONLY', 'tag'], ['THE GENESIS', 'b'], [' ', 'gap'], ['EVE / ZHEN\n'],
+    ['OPEN', 'tag'], ['ARCH', 'b'], [' ', 'gap'], ['EDEN\n'],
     ['', 'tag'], ['AFTERMESS', 'b'], [' ', 'gap'], ['6\n'],
     ['탐복 X 비팔알림 / 리트윗 OFF\n1T 1D 지향\n배려 리스트는 상호기재로 진행합니다']
   ];
