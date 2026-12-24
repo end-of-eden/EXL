@@ -89,7 +89,12 @@ button { font: inherit; color: inherit; }
 @supports not selector(::-webkit-scrollbar) { .win__scroll { scrollbar-width: thin; scrollbar-color: #b9bcc0 transparent; } }
 .win__scroll--banner { max-height: none; overflow: visible; padding-right: 12px; align-items: flex-start; gap: 8px; font-family: inherit; }
 .win__scroll--banner img { display: block; width: 200px; height: 40px; object-fit: cover; }
-.win__scroll--banner a { display: block; width: 200px; height: 40px; }
+.win__scroll--banner a { position: relative; display: block; width: 200px; height: 40px; overflow: hidden; }
+/* 맞팔 배너: 올리면 흐려지고 이름이 뜬다 */
+.win__scroll--banner a img { transition: filter .22s ease; }
+.win__scroll--banner a span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 4px; background: rgba(20, 21, 23, .32); color: #ffffff; font-size: 10px; font-weight: 700; letter-spacing: .16em; text-align: center; opacity: 0; transition: opacity .22s ease; pointer-events: none; }
+.win__scroll--banner a:hover img, .win__scroll--banner a:focus-visible img { filter: blur(2px) brightness(.65); }
+.win__scroll--banner a:hover span, .win__scroll--banner a:focus-visible span { opacity: 1; }
 .win__scroll--banner a:focus-visible { outline: 1px solid var(--ink); outline-offset: 2px; }
 .banner-head { margin-top: 6px; font-size: 10px; letter-spacing: .16em; font-weight: 700; }
 
@@ -137,4 +142,5 @@ button { font: inherit; color: inherit; }
   .caret.is-blink { animation: none; }
   .hud-label > b, .hud-label > small, .hud-num { transition: none; }
   .win.is-glitching { animation: none; }
+  .win__scroll--banner a img, .win__scroll--banner a span { transition: none; }
 }
