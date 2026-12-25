@@ -3,6 +3,8 @@
 html, body { margin: 0; height: 100%; }
 body { overflow: hidden; background: var(--paper); color: var(--ink); font-family: 'Poppins', 'Noto Sans KR', sans-serif; }
 button { font: inherit; color: inherit; }
+img { -webkit-user-drag: none; -webkit-touch-callout: none; user-select: none; }
+img[data-shareable] { -webkit-touch-callout: default; }
 
 .stage { position: absolute; left: 50%; top: 50%; background: var(--paper); overflow: hidden; transform: translate(-50%, -50%) scale(var(--s, 1)); }
 .stage--pc { width: 1440px; height: 900px; }
@@ -32,7 +34,7 @@ button { font: inherit; color: inherit; }
 .hud-label small { font-size: 9px; letter-spacing: .12em; color: var(--sub); }
 .hud-label.is-locked { cursor: default; }
 /* LOG 아래 인용 */
-.hud-quote { margin-top: 6px; white-space: pre-line; line-height: 1.7; font-style: italic; }
+.hud-quote { white-space: pre-line; line-height: 1.6; }
 .hud-label > b, .hud-label > small { transition: transform .15s ease; }
 .hud-num { transition: color .15s ease; }
 /* Poppins 숫자는 폭이 제각각이라 칸을 고정해 [01] [00] 대괄호 간격을 맞춘다 */
