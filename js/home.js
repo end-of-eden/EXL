@@ -35,7 +35,8 @@
   ];
   var TRACKS = [
     { videoId: '4FY-57Gt1TM', title: 'Sicilienne, Op.78', artist: 'Fauré', duration: 210 },
-    { videoId: 'YXAkmtv5ID4', title: '私は雨', artist: 'Inaba Kumori', duration: 220 }
+    { videoId: 'YXAkmtv5ID4', title: '私は雨', artist: 'Inaba Kumori', duration: 220 },
+    { videoId: '6hzrDeceEKc', title: 'Wonderwall', artist: 'Oasis', duration: 279 }
   ];
 
   var root = document.documentElement;
