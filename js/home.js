@@ -22,7 +22,8 @@
     ['AFTERMESS', '4 / 10'],
     ['EOC', 'DANIEL'],
     ['ARCH', 'HUGO'],
-    ['@KIT', '서미르']
+    ['@KIT', '서미르 / 독고린'],
+    ['@OHNYU', '서유준']
   ];
   var OWN_BANNERS = [
     ['img/banners/free-1.jpg', 'FREE 배너 1', 71],
