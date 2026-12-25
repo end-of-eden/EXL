@@ -91,7 +91,9 @@ img[data-shareable] { -webkit-touch-callout: default; }
 .win__scroll::-webkit-scrollbar-thumb { background: #b9bcc0; background-clip: padding-box; border: 3px solid transparent; }
 .win__scroll::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
 @supports not selector(::-webkit-scrollbar) { .win__scroll { scrollbar-width: thin; scrollbar-color: #b9bcc0 transparent; } }
-.win__scroll--banner { max-height: none; overflow: visible; padding-right: 12px; align-items: flex-start; gap: 8px; font-family: inherit; }
+.win__scroll--banner { align-items: flex-start; gap: 8px; font-family: inherit; }
+/* 모바일은 아래 공간이 모자라서 배너 창을 더 일찍 스크롤 */
+.stage--mobile .win__scroll--banner { max-height: 284px; }
 .win__scroll--banner img { display: block; width: 200px; height: 40px; object-fit: cover; }
 .win__scroll--banner img.is-tall { height: auto; }
 .win__scroll--banner a { display: block; width: 200px; height: 40px; }
