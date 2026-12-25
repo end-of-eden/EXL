@@ -35,7 +35,7 @@
     ['https://xn--py2b07nwwo.cherishes.me/', 'img/banners/mutual-felix.jpg', 'FELIX']
   ];
   var TRACKS = [
-    { videoId: 'ERbZuK2dh-Q', title: 'Sicilienne, Op.78', artist: 'Fauré', duration: 0 },
+    { videoId: 'ERbZuK2dh-Q', title: 'Sicilienne, Op.78', artist: 'Fauré', duration: 239 },
     { videoId: 'YXAkmtv5ID4', title: '私は雨', artist: 'Inaba Kumori', duration: 220 },
     { videoId: '6hzrDeceEKc', title: 'Wonderwall', artist: 'Oasis', duration: 279 }
   ];
