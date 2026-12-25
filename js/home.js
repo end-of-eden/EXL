@@ -82,6 +82,14 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(indentLabels);
   indentLabels();
 
+  // 우클릭·복사·끌어가기 막기 (우리 배너만 우클릭 저장 허용, 예전 사이트와 같음)
+  ['copy', 'cut', 'contextmenu', 'dragstart'].forEach(function (name) {
+    document.addEventListener(name, function (event) {
+      if (name === 'contextmenu' && event.target.closest && event.target.closest('[data-shareable]')) return;
+      event.preventDefault();
+    });
+  });
+
   // D-day
   // 한국 시간 2026년 12월 24일이 D+1
   var dday = 'D+' + (Math.floor((Date.now() + 9 * 3600000 - Date.UTC(2026, 11, 24)) / 86400000) + 1);
@@ -96,7 +104,7 @@
   });
   document.querySelectorAll('[data-banner-list]').forEach(function (box) {
     OWN_BANNERS.forEach(function (banner) {
-      box.append(el('img', { src: banner[0], alt: banner[1], width: '200', height: String(banner[2] || 40), class: banner[2] ? 'is-tall' : '' }));
+      box.append(el('img', { src: banner[0], alt: banner[1], width: '200', height: String(banner[2] || 40), class: banner[2] ? 'is-tall' : '', 'data-shareable': '' }));
     });
     box.append(el('span', { class: 'banner-head' }, ['MUTUALS']));
     MUTUALS.forEach(function (agent) {
